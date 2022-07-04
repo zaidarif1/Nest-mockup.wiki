@@ -10,11 +10,21 @@ Nest.js Provides with multiple decorators. For Controllers it provides the @Cont
 
 ## Connection to MySQL
 
-### Set up
+### Set Up
 
-You first need to set up your MySQL database and then you need to install the typeorm library from npm/yarn. You then need to to do the set up as shown in the file src/app.module.ts 
+You first need to set up your MySQL database and then you need to install the typeorm library from npm/yarn. You then need to to do the set up as shown in the file src/app.module.ts to connect your database to your nest app.
+
+### Define and Use Entities
+
+Define different entities and their schemas that will be used in your database as shown in the files in the folder **TypeOrm** using decorators provided by typeorm library. In the service you also need to import the entities that you are using and Inject those repositories so you can later use typeorm functions on them..
+
+### Using Stored Procedures
+
+Define the stored procedures in MySQL workbench. In nest.js, you can call the query function of typeorm to write sequel queries and to call stored procedures.
 
 ## Authentication and User Login
+
+
 
 ## Authorization
 
